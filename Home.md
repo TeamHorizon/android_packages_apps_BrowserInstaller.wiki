@@ -1,4 +1,4 @@
-Welcome to the android_packages_apps_BrowserInstaller wiki!
+Welcome to the BrowserInstaller wiki!
 
 What's this?
 * We thought that no one used the browser included in the ROM, so we built this to let the users decide which browser to use in a rost of the most used browsers by the community.
